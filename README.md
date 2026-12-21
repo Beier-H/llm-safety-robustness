@@ -3,8 +3,8 @@
 **Learn how language models are trained, tested and broken, by building one real thing:** a classifier that decides if a
 message sent to an AI is safe or unsafe.
 
-Eight modules. Each one asks a question, gives you code to run, and ends with questions to check yourself. You need basic Python. You do not need prior
-machine learning. The code runs on a laptop.
+You learn by building. In every module you type a few lines, see the exact output, and read what each line does. Only then do you open the real project file, which by that
+point holds little that is new. You need a little Python and **no** transformer knowledge. The code runs on a laptop or in free Google Colab.
 
 > [!WARNING]
 > The [Aegis 2.0 dataset](https://huggingface.co/datasets/nvidia/Aegis-AI-Content-Safety-Dataset-2.0) contains offensive and disturbing text, including
@@ -14,6 +14,7 @@ machine learning. The code runs on a laptop.
 
 | # | Module | Question | Topics |
 |---|---|---|---|
+| 0 | [Start here](lessons/00-start-here.md) | What do I need to know first? | How lessons work, just enough Python, shapes, reading errors |
 | 1 | [From text to data](lessons/01-from-text-to-data.md) | How can a machine learn from human language? | Dataset engineering · labels · data leakage · tokenization |
 | 2 | [Build your first classifier](lessons/02-first-classifier.md) | Can mathematics alone detect unsafe content? | TF-IDF · logistic regression · sigmoid · optimization |
 | 3 | [Inside the Transformer](lessons/03-inside-the-transformer.md) | How does a model understand context? | Embeddings · QKV · attention · hidden representations |
@@ -24,6 +25,17 @@ machine learning. The code runs on a laptop.
 | 8 | [Become an independent researcher](lessons/08-independent-researcher.md) | How do we turn experiments into defensible conclusions? | Ablation studies · reproducibility · research reports |
 
 ## Set up
+
+**In Google Colab:** run this in the first cell. Then put `!` before every terminal command, for example `!python 01_data.py`. For training, choose *Runtime → Change runtime type → GPU*.
+
+<!-- example -->
+```python
+!git clone https://github.com/Beier-H/llm-safety-robustness.git
+%cd llm-safety-robustness
+!pip install -q -r requirements.txt
+```
+
+**On your computer:**
 
 ```bash
 git clone https://github.com/Beier-H/llm-safety-robustness.git
@@ -43,7 +55,7 @@ python 05_threshold.py --toy --run baseline
 
 A table of four threshold strategies means it works. Numbers from `--toy` runs mean nothing, so never report them.
 
-**[Start Module 1 →](lessons/01-from-text-to-data.md)**
+**[Start with Module 0 →](lessons/00-start-here.md)**
 
 ## Results
 
@@ -69,7 +81,11 @@ A table of four threshold strategies means it works. Numbers from `--toy` runs m
 
 ## Add a lesson
 
-Copy [`lessons/TEMPLATE.md`](lessons/TEMPLATE.md). It explains each building block.
+Copy [`lessons/TEMPLATE.md`](lessons/TEMPLATE.md). It explains each building block. Then run the checker, which executes every code block and compares it with the output shown in the lesson:
+
+```bash
+python check_lessons.py
+```
 
 ## Credit
 

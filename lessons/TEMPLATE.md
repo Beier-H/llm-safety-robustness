@@ -1,49 +1,79 @@
 # Module N: Title
 
-***One question the reader will be able to answer at the end.***
+***One question the reader can answer at the end.***
 
 Topic · topic · topic
 
-<!-- BLOCK 1, PREDICT. GitHub turns [!TIP], [!NOTE] and [!WARNING] into coloured boxes. -->
+**After this lesson you can:** two or three things the reader will be able to do.
+
 > [!TIP]
 > **Predict first.** Ask for a guess that the code will prove right or wrong.
 
-## The idea
+## The big picture
 
-<!-- BLOCK 2, EXPLAIN. Plain words first, then the formula or diagram. Define each term once. -->
-Plain explanation.
-
-```math
-y = wx + b
-```
+Two or three plain sentences, then one diagram.
 
 ```mermaid
 flowchart LR
   A["Input"] --> B["What happens"] --> C["Output"]
 ```
 
-## Run it
+---
 
-<!-- BLOCK 3, DO. One command per box, so that GitHub's copy button copies just that. -->
-```bash
-python your_script.py
+## Part 1: One idea per part
+
+Explain the idea in plain words before any code. Then use the four blocks below. Keep each code block under about 12 lines, with values small enough to check by hand.
+
+**Type this**
+
+```python
+prices = [3, 5]
+print(sum(prices))
 ```
 
-## Read the code
+**You should see**
 
-<!-- BLOCK 4, CONNECT. Point to the few lines that matter. Use links relative to this file. -->
-- [`lora.py`](../lora.py): what to look for.
+```text
+8
+```
 
-## Experiment
+**Line by line**
 
-<!-- BLOCK 5, CHANGE ONE THING, and say what to watch. -->
+| Code | Meaning |
+|---|---|
+| `[3, 5]` | Explain every symbol that has not appeared in an earlier lesson. |
+| `sum(prices)` | Say **why** the line is there, not only what it does. |
+
+**Change it:** one small change, with something to predict.
+
+<!-- Do not write outputs by hand. "python check_lessons.py --fix" fills them in. -->
+
+---
+
+## Part 2: Read the real project code
+
+Show 3 to 10 lines from a real file, only after the reader has built a small version. The comment above the block makes the checker verify that it is an exact copy.
+
+<!-- from: lora.py -->
+```python
+self.scale = alpha / r
+```
+
+| New here | Meaning |
+|---|---|
+| ... | Explain only what the reader has not seen yet. |
+
+## Part 3: Run it on the real data
+
+Give the command, then say what to look for in the output.
 
 ## Check yourself
 
-<!-- BLOCK 6, TEST. Click-to-open answers. The empty lines inside are required. -->
+Answer first, then open.
+
 <details>
 <summary>A question that starts with "why"</summary>
 
-The answer.
+The answer. The empty lines around it are required.
 
 </details>

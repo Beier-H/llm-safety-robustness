@@ -3,3 +3,4 @@ __pycache__/
 data/
 runs/
 .DS_Store
+practice*.py
